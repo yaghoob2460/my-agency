@@ -1,0 +1,8 @@
+body { font-family: 'Inter', sans-serif; }
+.gradient-text { background: linear-gradient(135deg, #a78bfa, #6366f1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.glow { box-shadow: 0 0 60px rgba(139,92,246,0.15); }
+.card-hover { transition: transform 0.3s, box-shadow 0.3s; }
+.card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+.hero-glow { background: radial-gradient(ellipse at 50% 0%, rgba(139,92,246,0.15) 0%, transparent 60%); }
+input:focus, textarea:focus { outline: none; box-shadow: 0 0 0 2px #8b5cf6; }
+.nav-blur { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
